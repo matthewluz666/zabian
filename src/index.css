@@ -1,0 +1,259 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   ZABIAN — Global Stylesheet
+   "The constellation that watches over you."
+   ============================================================ */
+
+@layer base {
+  :root {
+    --color-space-black: #0a0a0a;
+    --color-space-deep: #0d0d1a;
+    --color-nebula-purple: #9d4edd;
+    --color-nebula-bright: #c77dff;
+    --color-cosmic-cyan: #00f0ff;
+    --color-star-white: #f0f0ff;
+    --scrollbar-width: 6px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: var(--color-space-black);
+    color: var(--color-star-white);
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    user-select: none;
+  }
+
+  ::selection {
+    background: rgba(157, 78, 221, 0.3);
+    color: var(--color-star-white);
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: var(--scrollbar-width);
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(157, 78, 221, 0.3);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(157, 78, 221, 0.5);
+  }
+}
+
+@layer components {
+  /* ---- Glass Card ---- */
+  .glass {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.05) 0%,
+      rgba(255, 255, 255, 0.02) 100%
+    );
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+  }
+
+  .glass-bright {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.08) 0%,
+      rgba(255, 255, 255, 0.03) 100%
+    );
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+  }
+
+  .glass-nebula {
+    background: linear-gradient(
+      135deg,
+      rgba(157, 78, 221, 0.08) 0%,
+      rgba(157, 78, 221, 0.02) 100%
+    );
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(157, 78, 221, 0.2);
+    border-radius: 16px;
+  }
+
+  /* ---- Text glow effects ---- */
+  .text-glow-purple {
+    text-shadow: 0 0 20px rgba(157, 78, 221, 0.8),
+      0 0 40px rgba(157, 78, 221, 0.4);
+  }
+
+  .text-glow-cyan {
+    text-shadow: 0 0 20px rgba(0, 240, 255, 0.8),
+      0 0 40px rgba(0, 240, 255, 0.4);
+  }
+
+  /* ---- Holographic border effect ---- */
+  .border-holo {
+    position: relative;
+  }
+  .border-holo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(
+      135deg,
+      rgba(157, 78, 221, 0.6),
+      rgba(0, 240, 255, 0.3),
+      rgba(157, 78, 221, 0.1)
+    );
+    -webkit-mask: linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+
+  /* ---- Nebula glow buttons ---- */
+  .btn-nebula {
+    background: linear-gradient(135deg, #9d4edd, #6b21c8);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 0.5rem 1.25rem;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 0 20px rgba(157, 78, 221, 0.4);
+  }
+  .btn-nebula:hover {
+    box-shadow: 0 0 30px rgba(157, 78, 221, 0.7),
+      0 0 60px rgba(157, 78, 221, 0.3);
+    transform: translateY(-1px);
+  }
+
+  /* ---- Animated star background ---- */
+  .star-field {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  /* ---- Titlebar (frameless window) ---- */
+  .titlebar {
+    height: 38px;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    -webkit-app-region: drag;
+    user-select: none;
+  }
+  .titlebar button {
+    -webkit-app-region: no-drag;
+  }
+
+  /* ---- Input styling ---- */
+  .zabian-input {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    color: var(--color-star-white);
+    font-family: "Inter", sans-serif;
+    transition: all 0.2s ease;
+    outline: none;
+  }
+  .zabian-input:focus {
+    border-color: rgba(157, 78, 221, 0.5);
+    box-shadow: 0 0 0 3px rgba(157, 78, 221, 0.1),
+      0 0 20px rgba(157, 78, 221, 0.15);
+    background: rgba(157, 78, 221, 0.04);
+  }
+  .zabian-input::placeholder {
+    color: rgba(240, 240, 255, 0.3);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Space Grotesk", sans-serif;
+  }
+  .font-mono {
+    font-family: "JetBrains Mono", monospace;
+  }
+
+  /* Drag region for frameless window */
+  .drag-region {
+    -webkit-app-region: drag;
+  }
+  .no-drag {
+    -webkit-app-region: no-drag;
+  }
+
+  /* Pulse ring animation */
+  .pulse-ring::after {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    border-radius: 50%;
+    border: 2px solid rgba(157, 78, 221, 0.4);
+    animation: pulseRing 2s cubic-bezier(0.455, 0.03, 0.515, 0.955) infinite;
+  }
+
+  @keyframes pulseRing {
+    0% {
+      transform: scale(0.9);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1.4);
+      opacity: 0;
+    }
+  }
+
+  /* Shimmer loading effect */
+  .shimmer {
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.03) 25%,
+      rgba(255, 255, 255, 0.08) 50%,
+      rgba(255, 255, 255, 0.03) 75%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -200% 0;
+    }
+    100% {
+      background-position: 200% 0;
+    }
+  }
+}

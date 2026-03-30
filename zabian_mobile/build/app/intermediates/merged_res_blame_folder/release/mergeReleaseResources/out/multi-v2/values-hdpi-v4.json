@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.zabian.zabian_mobile.app-mergeReleaseResources-47:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Matty Lutes\\.gradle\\caches\\8.10.2\\transforms\\d6f7baf4ed07dd2a9b7b54b0edbaae4e\\transformed\\appcompat-1.1.0\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

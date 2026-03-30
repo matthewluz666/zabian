@@ -1,0 +1,71 @@
+name: zabian_mobile
+description: "ZABIAN — The constellation that watches over you."
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Networking
+  web_socket_channel: ^3.0.1
+  qr_flutter: ^4.1.0
+  http: ^1.2.2
+
+  # Voice: STT + TTS
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.2.0
+
+  # Audio
+  just_audio: ^0.9.42
+  noise_meter: ^5.0.2
+
+  # Camera
+  camera: ^0.11.0
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # Animation
+  flutter_animate: ^4.5.2
+  lottie: ^3.1.2
+
+  # UI
+  flutter_markdown: ^0.7.4
+  shimmer: ^3.0.0
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.14
+  cached_network_image: ^3.4.1
+
+  # Storage
+  shared_preferences: ^2.3.2
+  path_provider: ^2.1.4
+  sqflite: ^2.4.1
+
+  # Utilities
+  uuid: ^4.5.1
+  intl: ^0.19.0
+  collection: ^1.19.0
+  equatable: ^2.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  riverpod_generator: ^2.6.1
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/lottie/

@@ -1,0 +1,5 @@
+ANTHROPIC_API_KEY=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
+ANTHROPIC_MODEL=claude-opus-4-5
+
+ZABIAN_SECRET_KEY=zabian-constellation-watches-over-you-matty-2026
+ZABIAN_DEBUG=false

@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.zabian.zabian_mobile.app-mergeReleaseResources-47:/values-watch-v20/values-watch-v20.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Matty Lutes\\.gradle\\caches\\8.10.2\\transforms\\d6f7baf4ed07dd2a9b7b54b0edbaae4e\\transformed\\appcompat-1.1.0\\res\\values-watch-v20\\values-watch-v20.xml",
+                    "from": {
+                        "startLines": "2,5,8",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,214,385",
+                        "endLines": "4,7,10",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "209,380,553"
+                    }
+                }
+            ]
+        }
+    ]
+}
